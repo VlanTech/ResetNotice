@@ -134,7 +134,7 @@
     <string name="interval_quota">Cuota de %1$s</string>
     <string name="under_minute">menos de 1 min</string>
     <string name="notify_countdown_title">Reinicio en %1$s</string>
-    <string name="notify_due_title">Cuota de %1$s reiniciada</string>
+    <string name="notify_due_title">%1$s · Cuota reiniciada</string>
     <string name="notify_planned_body">%1$s\nReinicio: %2$s</string>
     <string name="notify_done_body">%1$s\nReinicio: %2$s\nPróximo: %3$s</string>
     <string name="notify_active_count">Temporizadores activos: %1$d</string>

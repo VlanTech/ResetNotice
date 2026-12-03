@@ -238,12 +238,12 @@ final class AlarmEngine {
                     else if (!notificationsAllowed(context)) notificationStatus = HistoryStore.PERMISSION;
                     else {
                         Context localized = AppPreferences.localized(context);
-                        String label = p.account + " · " + I18n.slot(localized, current);
+                        String label = p.platform + " " + p.account;
                         String body = current.oneShot ?
                                 localized.getString(R.string.notify_once_done_body, label, timeLabel(due)) :
                                 localized.getString(R.string.notify_done_body, label, timeLabel(due), timeLabel(next));
                         boolean submitted = notify(context, AlarmIdentity.id(p.id, current.id, false), p.id,
-                                localized.getString(R.string.notify_due_title, p.platform),
+                                localized.getString(R.string.notify_due_title, I18n.slot(localized, current)),
                                 body);
                         if (submitted && current.oneShot) {
                             current.atDelivered = true;

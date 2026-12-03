@@ -134,9 +134,9 @@
     <string name="interval_quota">%1$s限額</string>
     <string name="under_minute">不足 1 分鐘</string>
     <string name="notify_countdown_title">距重置還有 %1$s</string>
-    <string name="notify_due_title">%1$s 額度已重置</string>
+    <string name="notify_due_title">%1$s·額度已重置</string>
     <string name="notify_planned_body">%1$s\n重置：%2$s</string>
-    <string name="notify_done_body">%1$s\n已重置：%2$s\n下次：%3$s</string>
+    <string name="notify_done_body">%1$s\n已重置：%2$s\n下次重置：%3$s</string>
     <string name="notify_active_count">共 %1$d 個額度計時中</string>
     <string name="ongoing_notification">常駐計時通知</string>
     <string name="ongoing_hint">關閉僅停止常駐通知和前景計時服務，提前／到點提醒及開機恢復仍有效。</string>

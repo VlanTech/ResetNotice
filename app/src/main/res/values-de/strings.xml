@@ -134,7 +134,7 @@
     <string name="interval_quota">%1$s-Limit</string>
     <string name="under_minute">unter 1 Min.</string>
     <string name="notify_countdown_title">Reset in %1$s</string>
-    <string name="notify_due_title">%1$s-Limit zurückgesetzt</string>
+    <string name="notify_due_title">%1$s · Kontingent zurückgesetzt</string>
     <string name="notify_planned_body">%1$s\nReset: %2$s</string>
     <string name="notify_done_body">%1$s\nReset: %2$s\nNächster: %3$s</string>
     <string name="notify_active_count">Aktive Timer: %1$d</string>

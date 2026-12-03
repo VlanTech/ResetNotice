@@ -134,7 +134,7 @@
     <string name="interval_quota">Лимит %1$s</string>
     <string name="under_minute">менее 1 мин</string>
     <string name="notify_countdown_title">Сброс через %1$s</string>
-    <string name="notify_due_title">Лимит %1$s сброшен</string>
+    <string name="notify_due_title">%1$s · Лимит сброшен</string>
     <string name="notify_planned_body">%1$s\nСброс: %2$s</string>
     <string name="notify_done_body">%1$s\nСброс: %2$s\nСледующий: %3$s</string>
     <string name="notify_active_count">Активных таймеров: %1$d</string>

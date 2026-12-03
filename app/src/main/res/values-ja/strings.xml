@@ -134,7 +134,7 @@
     <string name="interval_quota">%1$s枠</string>
     <string name="under_minute">1分未満</string>
     <string name="notify_countdown_title">リセットまで %1$s</string>
-    <string name="notify_due_title">%1$s の利用枠リセット</string>
+    <string name="notify_due_title">%1$s · リセット完了</string>
     <string name="notify_planned_body">%1$s\nリセット：%2$s</string>
     <string name="notify_done_body">%1$s\nリセット済み：%2$s\n次回：%3$s</string>
     <string name="notify_active_count">稼働中：%1$d 件</string>

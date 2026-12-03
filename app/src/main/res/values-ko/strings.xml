@@ -134,7 +134,7 @@
     <string name="interval_quota">%1$s 한도</string>
     <string name="under_minute">1분 미만</string>
     <string name="notify_countdown_title">리셋까지 %1$s</string>
-    <string name="notify_due_title">%1$s 한도 리셋됨</string>
+    <string name="notify_due_title">%1$s · 한도 초기화 완료</string>
     <string name="notify_planned_body">%1$s\n리셋: %2$s</string>
     <string name="notify_done_body">%1$s\n리셋: %2$s\n다음: %3$s</string>
     <string name="notify_active_count">활성 타이머: %1$d개</string>

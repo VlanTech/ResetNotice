@@ -1,11 +1,12 @@
 # 发行安装包
 
-当前稳定版：[ResetNotice v1.13.0 APK](ResetNotice-v1.13.0.apk)
+当前稳定版：[ResetNotice v1.13.1 APK](ResetNotice-v1.13.1.apk)
 
 Android 6.0 及以上；与此前版本使用相同签名，支持直接覆盖升级。
 
-- [v1.13.0 更新说明](../docs/releases/v1.13.0.md)
-- SHA-256: `68ac6462d58eeb1f9cbc7e08bd65d46e854b97feeff233631aed3a4c054d537b`
+- [v1.13.1 更新说明](../docs/releases/v1.13.1.md)
+- SHA-256: `50e0cfb73d61e2c448d27f8b7a5716b420559c5fb98a92f3f9308fee7b1cef6c`
+- 历史版：[v1.13.0 APK](ResetNotice-v1.13.0.apk) · [更新说明](../docs/releases/v1.13.0.md)
 - 历史版：[v1.12.0 APK](ResetNotice-v1.12.0.apk) · [更新说明](../docs/releases/v1.12.0.md)
 - 历史版：[v1.11.0 APK](ResetNotice-v1.11.0.apk) · [更新说明](../docs/releases/v1.11.0.md)
 - 历史版：[v1.10.0 APK](ResetNotice-v1.10.0.apk) · [更新说明](../docs/releases/v1.10.0.md)

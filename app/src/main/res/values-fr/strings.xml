@@ -134,7 +134,7 @@
     <string name="interval_quota">Quota de %1$s</string>
     <string name="under_minute">moins de 1 min</string>
     <string name="notify_countdown_title">Reset dans %1$s</string>
-    <string name="notify_due_title">Quota %1$s réinitialisé</string>
+    <string name="notify_due_title">%1$s · Quota réinitialisé</string>
     <string name="notify_planned_body">%1$s\nReset : %2$s</string>
     <string name="notify_done_body">%1$s\nReset : %2$s\nProchain : %3$s</string>
     <string name="notify_active_count">Minuteurs actifs : %1$d</string>
